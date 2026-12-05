@@ -100,9 +100,17 @@ In the trial window:
    build or test locations when their output can be parsed by Neovim.
    Inside Zellij, use `Space g` from Normal mode to open live grep.
    `Ctrl-g` belongs to Zellij in that session.
-5. Yank disposable text with `"+yy` and paste it into the trial shell.
-   Copy disposable text from the terminal and paste it with `"+p` inside
-   Neovim. Repeat in Zellij and check that `Ctrl-R` still reaches Zsh.
+5. In Zsh, run `printf %s graphite-shell | wl-copy`. In Neovim, press
+   `"+p` in Normal mode and check that `graphite-shell` appears. Replace
+   it with `graphite-editor` on its own line and yank that line with
+   `"+yy`. In Zsh, run `wl-paste` and check that it prints
+   `graphite-editor`. Use a disposable buffer and skip this check if you
+   want to retain the current desktop clipboard contents.
+6. Repeat the shortcut checks inside Zellij. After running
+   `print graphite-history` in Zsh, `Ctrl-R` should show Zsh's history
+   search prompt and find that command. In Neovim, `Space f` should
+   open a file list with a preview, and `Space g` should show live grep
+   results as you type.
 
 ## Language tooling
 
