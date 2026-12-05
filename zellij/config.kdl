@@ -1,0 +1,19 @@
+// A manual project session, with Ctrl-g opening multiplexer modes.
+keybinds preset="unlock-first" {}
+
+theme "graphite"
+themes {
+    graphite {
+        fg "#E0E1DE"
+        bg "#1C1E20"
+        black "#101112"
+        red "#E89E9A"
+        green "#AEC69A"
+        yellow "#E1BE81"
+        blue "#A4B5CF"
+        magenta "#C7AED1"
+        cyan "#8DCAC2"
+        white "#E0E1DE"
+        orange "#E1BE81"
+    }
+}
