@@ -1,21 +1,10 @@
 vim.g.mapleader = " "
+vim.g.maplocalleader = " "
 
-vim.opt.background = "dark"
-vim.opt.termguicolors = true
-vim.opt.number = true
-vim.opt.undofile = true
-
+require("config.options")
 vim.cmd.colorscheme("graphite")
 
-if vim.fn.executable("clangd") == 1 then
-  vim.lsp.enable("clangd")
-end
+require("config.autocmds")
+require("config.lazy")
+require("config.keymaps")
 
-if vim.fn.executable("pyright-langserver") == 1 then
-  vim.lsp.enable("pyright")
-end
-
-vim.pack.add({ { src = "https://github.com/ibhagwan/fzf-lua" } })
-
-vim.keymap.set("n", "<leader>f", "<Cmd>FzfLua files<CR>", { desc = "Find files" })
-vim.keymap.set("n", "<leader>g", "<Cmd>FzfLua live_grep<CR>", { desc = "Search project text" })
